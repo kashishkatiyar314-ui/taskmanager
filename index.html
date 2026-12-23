@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organize your day, achieve your goals!</p>
+        </header>
+
+        <div class="task-box">
+            <h2>My Daily Tasks</h2>
+
+            <div class="input-area">
+                <input type="text" id="taskInput"
+                    placeholder="Enter your task...">
+                <button onclick="addTask()">Add</button>
+            </div>
+
+            <div class="task-stats">
+                <span id="totalTasks">Total: 0</span>
+                <span id="completedTasks">Completed: 0</span>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <button class="clear-btn" onclick="clearTasks()">
+                Clear All Tasks
+            </button>
+        </div>
+
+        <footer>
+            <p>Made with ❤️aa eeeeusing HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

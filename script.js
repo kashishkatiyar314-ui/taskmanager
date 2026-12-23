@@ -1,0 +1,93 @@
+
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+function saveTasks() {
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+}
+
+function addTask() {
+    let input = document.getElementById("taskInput");
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    tasks.push({
+        text: task,
+        completed: false
+    });
+
+    input.value = "";
+    saveTasks();
+    displayTasks();
+}
+
+function displayTasks() {
+    let list = document.getElementById("taskList");
+    list.innerHTML = "";
+
+    tasks.forEach((task, index) => {
+        let li = document.createElement("li");
+
+        if (task.completed) {
+            li.classList.add("completed");
+        }
+
+        let span = document.createElement("span");
+        span.className = "task-text";
+        span.textContent = task.text;
+
+        let actions = document.createElement("div");
+        actions.className = "actions";
+
+        let doneBtn = document.createElement("button");
+        doneBtn.className = "done-btn";
+        doneBtn.textContent = task.completed ? "Undo" : "Done";
+        doneBtn.onclick = () => toggleTask(index);
+
+        let deleteBtn = document.createElement("button");
+        deleteBtn.className = "delete-btn";
+        deleteBtn.textContent = "Delete";
+        deleteBtn.onclick = () => deleteTask(index);
+
+        actions.append(doneBtn, deleteBtn);
+        li.append(span, actions);
+        list.appendChild(li);
+    });
+
+    document.getElementById("totalTasks").textContent =
+        "Total: " + tasks.length;
+
+    document.getElementById("completedTasks").textContent =
+        "Completed: " + tasks.filter(t => t.completed).length;
+}
+
+function toggleTask(index) {
+    tasks[index].completed = !tasks[index].completed;
+    saveTasks();
+    displayTasks();
+}
+
+function deleteTask(index) {
+    tasks.splice(index, 1);
+    saveTasks();
+    displayTasks();
+}
+
+function clearTasks() {
+    if (confirm("Are you sure you want to clear all tasks?")) {
+        tasks = [];
+        saveTasks();
+        displayTasks();
+    }
+}
+
+document.getElementById("taskInput").addEventListener("keypress", function(e) {
+    if (e.key === "Enter") {
+        addTask();
+    }
+});
+
+displayTasks();
