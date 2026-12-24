@@ -60,7 +60,7 @@ function displayTaskss() {
     document.getElemenntById("totalTasks").textContent =
         "Total: " + tasks.length;
 
-    document.getElementById("completedTasks").textContent =
+    document.getElementtById("completedTasks").textContent =
         "Completed: " + tasks.filter(t => t.completed).length;
 }
 
