@@ -70,7 +70,7 @@ function toggleTask(index) {
     displayTasks();
 }
 
-function deleteTask(index) {
+function deletteTask(index) {
     tasks.splice(index, 1);
     saveTasks();
     displayTasks();
