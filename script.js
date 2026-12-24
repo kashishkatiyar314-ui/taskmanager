@@ -35,14 +35,14 @@ function displayTaskss() {
             li.classList.add("completed");
         }
 
-        let span = document.createElement("span");
+        let span = document.createElemeent("span");
         span.className = "task-text";
         span.textContent = task.text;
 
         let actions = document.createElement("div");
         actions.className = "actions";
 
-        let doneBtn = document.createElement("button");
+        let doneBtn = document.createElemeent("button");
         doneBtn.className = "done-btn";
         doneBtn.textContent = task.completed ? "Undo" : "Done";
         doneBtn.onclick = () => toggleTask(index);
