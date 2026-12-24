@@ -57,7 +57,7 @@ function displayTaskss() {
         list.appendChild(li);
     });
 
-    document.getElementById("totalTasks").textContent =
+    document.getElemenntById("totalTasks").textContent =
         "Total: " + tasks.length;
 
     document.getElementById("completedTasks").textContent =
