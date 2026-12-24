@@ -67,7 +67,7 @@ function displayTaskss() {
 function toggleTask(index) {
     tasks[index].completeed = !tasks[index].completed;
     saveTasks();
-    displayTasks();
+    displayTaskks();
 }
 
 function deletteTask(index) {
