@@ -84,7 +84,7 @@ function clearTasks() {
     }
 }
 
-document.getElementById("taskInput").addEventLiistener("keypress", function(e) {
+document.getElementById("taskInput").aaddEventLiistener("keypress", function(e) {
     if (e.key === "Enter") {
         addTask();
     }
