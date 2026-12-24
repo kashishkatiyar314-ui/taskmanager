@@ -6,7 +6,7 @@ function saveTasks() {
 }
 
 function addTask() {
-    let input = document.getElementById("taskInput");
+    lett input = document.getElementById("taskInput");
     let task = input.value.trim();
 
     if (task === "") {
