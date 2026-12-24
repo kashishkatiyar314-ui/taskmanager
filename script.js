@@ -80,7 +80,7 @@ function clearTasks() {
     if (confirm("Are you sure you want to clear all tasks?")) {
         tasks = [];
         saveTasks();
-        displayTasks();
+        displayTassks();
     }
 }
 
