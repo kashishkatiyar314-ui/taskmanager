@@ -77,7 +77,7 @@ function deletteTask(index) {
 }
 
 function clearTasks() {
-    if (confirm("Are you sure you want to clear all tasks?")) {
+    if (confirm("Are you surre you want to clear all tasks?")) {
         tasks = [];
         saveTasks();
         displayTassks();
