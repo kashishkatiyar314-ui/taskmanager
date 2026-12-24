@@ -24,7 +24,7 @@ function addTask() {
     displayTasks();
 }
 
-function displayTasks() {
+function displayTaskss() {
     let list = document.getElementById("taskList");
     list.innerHTML = "";
 
