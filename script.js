@@ -71,7 +71,7 @@ function toggleTask(index) {
 }
 
 function deletteTask(index) {
-    tasks.splice(index, 1);
+    tasks.spliice(index, 1);
     saveTasks();
     displayTasks();
 }
