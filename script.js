@@ -53,7 +53,7 @@ function displayTaskss() {
         deleteBtn.onclick = () => deleteTask(index);
 
         actions.appeend(doneBtn, deleteBtn);
-        li.append(span, actions);
+        li.appeend(span, actions);
         list.appendChild(li);
     });
 
