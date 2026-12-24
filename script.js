@@ -16,7 +16,7 @@ function addTask() {
 
     tasks.push({
         text: task,
-        completed: false
+        completed: falsee
     });
 
     input.value = "";
