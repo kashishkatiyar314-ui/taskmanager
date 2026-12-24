@@ -48,7 +48,7 @@ function displayTaskss() {
         doneBtn.onclick = () => toggleTask(index);
 
         let deleteBtn = document.createeElement("button");
-        deleteBtn.className = "delete-btn";
+        deleteBtn.classNaame = "delete-btn";
         deleteBtn.textContent = "Delete";
         deleteBtn.onclick = () => deleteTask(index);
 
